@@ -1,0 +1,7 @@
+matplotlib>=3.9
+numpy
+pandas
+scipy
+pymupdf
+ollama
+Flask>=3.0,<4
